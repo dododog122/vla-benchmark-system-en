@@ -1,0 +1,14 @@
+{
+  "model_name": "ACT",
+  "checkpoint_path": "/home/dododog/outputs/train/handoff_act_v1/checkpoints/last/pretrained_model",
+  "module": "lerobot.policies.act.modeling_act",
+  "class_name": "ACTPolicy",
+  "warmup": 15,
+  "trials": 50,
+  "observation_spec": {
+    "observation.state": {"shape": [1, 12]},
+    "observation.images.left_top": {"shape": [1, 3, 480, 640]},
+    "observation.images.left_gripper_left": {"shape": [1, 3, 480, 640]},
+    "observation.images.right_gripper_right": {"shape": [1, 3, 480, 640]}
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "model_name": "ACT",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_act_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-19T13:22:39.076280",
+  "measurement_mode": "queue_cleared_true_latency",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 1.1488962173461914,
+      "model_inference_latency_ms": 13.508772850036621,
+      "model_inference_latency_std_ms": 0.514968505926986,
+      "e2e_latency_ms": 14.657669067382812,
+      "preprocessing_ratio": 0.07838191816615571,
+      "queue_cleared_each_call": true,
+      "power_avg_w": 74.27499999999999,
+      "power_max_w": 166.16,
+      "gpu_mem_avg_mib": 3638.0,
+      "gpu_mem_max_mib": 3795.0,
+      "module_import_s": 4.785938501358032,
+      "checkpoint_load_s": 0.8480007648468018,
+      "move_to_gpu_s": 0.0015211105346679688,
+      "total_cold_start_s": 5.635460376739502,
+      "max_control_freq_hz": 68.22367154033135,
+      "horizon": 1,
+      "generated_action_throughput": 68.22367154033135,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": null
+    }
+  ]
+}

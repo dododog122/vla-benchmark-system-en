@@ -1,0 +1,148 @@
+{
+  "model_name": "GR00T_realaction80",
+  "checkpoint_path": "/home/advan/outputs/train/groot_realaction80/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-19T10:16:13.390514",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 13.819398880004883,
+      "model_inference_latency_ms": 41.173672676086426,
+      "e2e_latency_ms": 54.99307155609131,
+      "preprocessing_ratio": 0.2512934536836973,
+      "power_avg_w": 61.978571428571435,
+      "power_max_w": 87.66,
+      "gpu_mem_avg_mib": 8237.0,
+      "gpu_mem_max_mib": 15415.0,
+      "module_import_s": 4.772294044494629,
+      "checkpoint_load_s": 10.91219162940979,
+      "move_to_gpu_s": 0.012273550033569336,
+      "total_cold_start_s": 15.696759223937988,
+      "max_control_freq_hz": 18.18410886506002,
+      "generated_action_throughput": 363.6821773012004,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 20
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 15.808267593383789,
+      "model_inference_latency_ms": 17.395710945129395,
+      "e2e_latency_ms": 33.203978538513184,
+      "preprocessing_ratio": 0.4760955852036777,
+      "power_avg_w": 78.14416666666666,
+      "power_max_w": 91.65,
+      "gpu_mem_avg_mib": 11018.166666666666,
+      "gpu_mem_max_mib": 15395.0,
+      "module_import_s": 1.2159347534179688e-05,
+      "checkpoint_load_s": 26.303449869155884,
+      "move_to_gpu_s": 0.011058807373046875,
+      "total_cold_start_s": 26.314520835876465,
+      "max_control_freq_hz": 30.11687285727231,
+      "generated_action_throughput": 1204.6749142908925,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 40
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 16.80291175842285,
+      "model_inference_latency_ms": 17.618775367736816,
+      "e2e_latency_ms": 34.42168712615967,
+      "preprocessing_ratio": 0.48814898865468553,
+      "power_avg_w": 79.56235294117647,
+      "power_max_w": 94.89,
+      "gpu_mem_avg_mib": 12017.64705882353,
+      "gpu_mem_max_mib": 15696.0,
+      "module_import_s": 1.1444091796875e-05,
+      "checkpoint_load_s": 8.509269714355469,
+      "move_to_gpu_s": 0.009800195693969727,
+      "total_cold_start_s": 8.519081354141235,
+      "max_control_freq_hz": 29.051452252612673,
+      "generated_action_throughput": 1743.0871351567605,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 60
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 17.083792686462402,
+      "model_inference_latency_ms": 45.610690116882324,
+      "e2e_latency_ms": 62.69448280334473,
+      "preprocessing_ratio": 0.27249276048818427,
+      "power_avg_w": 79.30833333333332,
+      "power_max_w": 89.39,
+      "gpu_mem_avg_mib": 8490.166666666666,
+      "gpu_mem_max_mib": 15696.0,
+      "module_import_s": 1.1205673217773438e-05,
+      "checkpoint_load_s": 8.74649715423584,
+      "move_to_gpu_s": 0.011147260665893555,
+      "total_cold_start_s": 8.757655620574951,
+      "max_control_freq_hz": 15.950366847059314,
+      "generated_action_throughput": 1276.0293477647451,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 80
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 16.383438110351562,
+      "model_inference_latency_ms": 16.138839721679688,
+      "e2e_latency_ms": 32.52227783203125,
+      "preprocessing_ratio": 0.503760474434404,
+      "power_avg_w": 54.59,
+      "power_max_w": 86.47,
+      "gpu_mem_avg_mib": 7061.166666666667,
+      "gpu_mem_max_mib": 15395.0,
+      "module_import_s": 1.1205673217773438e-05,
+      "checkpoint_load_s": 8.018253564834595,
+      "move_to_gpu_s": 0.009515523910522461,
+      "total_cold_start_s": 8.027780294418335,
+      "max_control_freq_hz": 30.74815377830326,
+      "generated_action_throughput": 3074.815377830326,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 100
+      }
+    }
+  ]
+}

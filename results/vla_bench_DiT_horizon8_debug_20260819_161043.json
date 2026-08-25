@@ -1,0 +1,57 @@
+{
+  "model_name": "DiT_horizon8_debug",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_diffusion_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-19T16:10:43.942172",
+  "results": [
+    {
+      "has_queue_mechanism": false,
+      "queue_attribute": null,
+      "pure_inference": {
+        "ttfac_ms": 0.9627342224121094,
+        "inference_latency_ms": 61.86312198638916,
+        "inference_latency_std_ms": 167.2626849993886,
+        "e2e_latency_ms": 62.82585620880127,
+        "max_freq_hz": 15.91701347732544,
+        "generated_action_throughput": 127.33610781860352,
+        "power_avg_w": 130.48285714285714,
+        "power_max_w": 286.36,
+        "gpu_mem_avg_mib": 4999.785714285715,
+        "gpu_mem_max_mib": 6486.0
+      },
+      "effective_control": {
+        "ttfac_ms": 0.9627342224121094,
+        "inference_latency_ms": 61.86312198638916,
+        "inference_latency_std_ms": 167.2626849993886,
+        "e2e_latency_ms": 62.82585620880127,
+        "max_freq_hz": 15.91701347732544,
+        "generated_action_throughput": 127.33610781860352,
+        "power_avg_w": 130.48285714285714,
+        "power_max_w": 286.36,
+        "gpu_mem_avg_mib": 4999.785714285715,
+        "gpu_mem_max_mib": 6486.0
+      },
+      "module_import_s": 4.913938283920288,
+      "checkpoint_load_s": 2.4649500846862793,
+      "move_to_gpu_s": 0.0022439956665039062,
+      "total_cold_start_s": 7.381132364273071,
+      "horizon": 8,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 8
+      }
+    }
+  ]
+}

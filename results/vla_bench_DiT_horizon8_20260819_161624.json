@@ -1,0 +1,57 @@
+{
+  "model_name": "DiT_horizon8",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_diffusion_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-19T16:16:24.606725",
+  "results": [
+    {
+      "has_queue_mechanism": true,
+      "queue_info": "('dict', '_queues')",
+      "pure_inference": {
+        "ttfac_ms": 1.1990070343017578,
+        "inference_latency_ms": 495.4132556915283,
+        "inference_latency_std_ms": 7.696723489103388,
+        "e2e_latency_ms": 496.6122627258301,
+        "max_freq_hz": 2.0136433895352286,
+        "generated_action_throughput": 16.10914711628183,
+        "power_avg_w": 151.11970588235295,
+        "power_max_w": 287.85,
+        "gpu_mem_avg_mib": 5065.588235294118,
+        "gpu_mem_max_mib": 6550.0
+      },
+      "effective_control": {
+        "ttfac_ms": 1.025090217590332,
+        "inference_latency_ms": 68.59864234924316,
+        "e2e_latency_ms": 69.6237325668335,
+        "n_samples": 50,
+        "max_freq_hz": 14.362918549936632,
+        "generated_action_throughput": 114.90334839949305,
+        "power_avg_w": 142.086,
+        "power_max_w": 286.08,
+        "gpu_mem_avg_mib": 5073.3,
+        "gpu_mem_max_mib": 6550.0
+      },
+      "module_import_s": 4.842039108276367,
+      "checkpoint_load_s": 2.4089624881744385,
+      "move_to_gpu_s": 0.0020270347595214844,
+      "total_cold_start_s": 7.253028631210327,
+      "horizon": 8,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 8
+      }
+    }
+  ]
+}

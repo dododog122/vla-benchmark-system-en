@@ -1,0 +1,29 @@
+{
+  "model_name": "DiffusionPolicy",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_diffusion_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-13T11:58:08.341962",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 4.061708450317383,
+      "model_inference_latency_ms": 752.7287006378174,
+      "e2e_latency_ms": 756.7904090881348,
+      "preprocessing_ratio": 0.005367018928280791,
+      "power_avg_w": 156.21392857142857,
+      "power_max_w": 297.48,
+      "gpu_mem_avg_mib": 21639.714285714286,
+      "gpu_mem_max_mib": 43050.0,
+      "max_control_freq_hz": 1.321369811233352,
+      "model_size_b": 0.270658348,
+      "sweep_overrides": {
+        "n_action_steps": 4,
+        "num_inference_steps": 4
+      }
+    }
+  ]
+}

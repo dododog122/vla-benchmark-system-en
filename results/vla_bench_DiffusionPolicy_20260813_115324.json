@@ -1,0 +1,109 @@
+{
+  "model_name": "DiffusionPolicy",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_diffusion_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-13T11:53:24.303935",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 3.6873960494995117,
+      "model_inference_latency_ms": 765.313458442688,
+      "e2e_latency_ms": 769.0008544921875,
+      "preprocessing_ratio": 0.004795048052234606,
+      "power_avg_w": 158.01392857142858,
+      "power_max_w": 299.05,
+      "gpu_mem_avg_mib": 21639.714285714286,
+      "gpu_mem_max_mib": 43050.0,
+      "max_control_freq_hz": 1.3003886720780742,
+      "model_size_b": 0.270658348,
+      "sweep_overrides": {
+        "n_action_steps": 4,
+        "num_inference_steps": 4
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 3.477935791015625,
+      "model_inference_latency_ms": 493.77267360687256,
+      "e2e_latency_ms": 497.2506093978882,
+      "preprocessing_ratio": 0.006994331882724076,
+      "power_avg_w": 156.799375,
+      "power_max_w": 298.89,
+      "gpu_mem_avg_mib": 21634.25,
+      "gpu_mem_max_mib": 43060.0,
+      "max_control_freq_hz": 2.011058369965362,
+      "model_size_b": 0.270658348,
+      "sweep_overrides": {
+        "n_action_steps": 8,
+        "num_inference_steps": 4
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 3.205094337463379,
+      "model_inference_latency_ms": 492.2281265258789,
+      "e2e_latency_ms": 495.4332208633423,
+      "preprocessing_ratio": 0.006469276185957371,
+      "power_avg_w": 155.416875,
+      "power_max_w": 296.84,
+      "gpu_mem_avg_mib": 21634.25,
+      "gpu_mem_max_mib": 43060.0,
+      "max_control_freq_hz": 2.0184354982441413,
+      "model_size_b": 0.270658348,
+      "sweep_overrides": {
+        "n_action_steps": 8,
+        "num_inference_steps": 8
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 3.9236974716186523,
+      "model_inference_latency_ms": 508.29527378082275,
+      "e2e_latency_ms": 512.2189712524414,
+      "preprocessing_ratio": 0.007660195525411147,
+      "power_avg_w": 156.300625,
+      "power_max_w": 296.93,
+      "gpu_mem_avg_mib": 21634.25,
+      "gpu_mem_max_mib": 43060.0,
+      "max_control_freq_hz": 1.95229004805283,
+      "model_size_b": 0.270658348,
+      "sweep_overrides": {
+        "n_action_steps": 8,
+        "num_inference_steps": 16
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 3.737010955810547,
+      "model_inference_latency_ms": 492.41981506347656,
+      "e2e_latency_ms": 496.1568260192871,
+      "preprocessing_ratio": 0.007531914829818905,
+      "power_avg_w": 156.50375,
+      "power_max_w": 300.32,
+      "gpu_mem_avg_mib": 21634.25,
+      "gpu_mem_max_mib": 43060.0,
+      "max_control_freq_hz": 2.0154917710658022,
+      "model_size_b": 0.270658348,
+      "sweep_overrides": {
+        "n_action_steps": 16,
+        "num_inference_steps": 8
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 3.1516027450561523,
+      "model_inference_latency_ms": 485.98716259002686,
+      "e2e_latency_ms": 489.138765335083,
+      "preprocessing_ratio": 0.006443166987382724,
+      "power_avg_w": 156.04125,
+      "power_max_w": 299.32,
+      "gpu_mem_avg_mib": 21634.25,
+      "gpu_mem_max_mib": 43060.0,
+      "max_control_freq_hz": 2.044409625385044,
+      "model_size_b": 0.270658348,
+      "sweep_overrides": {
+        "n_action_steps": 32,
+        "num_inference_steps": 8
+      }
+    }
+  ]
+}

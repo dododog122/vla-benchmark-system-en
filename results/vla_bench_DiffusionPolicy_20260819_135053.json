@@ -1,0 +1,200 @@
+{
+  "model_name": "DiffusionPolicy",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_diffusion_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-19T13:50:53.845162",
+  "measurement_mode": "queue_cleared_true_latency",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 1.1542797088623047,
+      "model_inference_latency_ms": 127.0991849899292,
+      "model_inference_latency_std_ms": 214.3550489327714,
+      "e2e_latency_ms": 128.2534646987915,
+      "preprocessing_ratio": 0.008999988511602223,
+      "queue_cleared_each_call": false,
+      "power_avg_w": 129.897,
+      "power_max_w": 279.42,
+      "gpu_mem_avg_mib": 1536.9,
+      "gpu_mem_max_mib": 2791.0,
+      "module_import_s": 4.6606175899505615,
+      "checkpoint_load_s": 2.4220550060272217,
+      "move_to_gpu_s": 0.002085447311401367,
+      "total_cold_start_s": 7.084758043289185,
+      "max_control_freq_hz": 7.797060316058835,
+      "horizon": 4,
+      "generated_action_throughput": 31.18824126423534,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 4,
+        "num_inference_steps": 4
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 1.1335515975952148,
+      "model_inference_latency_ms": 67.2566032409668,
+      "model_inference_latency_std_ms": 166.55062906880116,
+      "e2e_latency_ms": 68.39015483856201,
+      "preprocessing_ratio": 0.016574777470105363,
+      "queue_cleared_each_call": false,
+      "power_avg_w": 120.86333333333333,
+      "power_max_w": 279.82,
+      "gpu_mem_avg_mib": 1538.8333333333333,
+      "gpu_mem_max_mib": 2801.0,
+      "module_import_s": 8.821487426757812e-06,
+      "checkpoint_load_s": 2.0576932430267334,
+      "move_to_gpu_s": 0.002031564712524414,
+      "total_cold_start_s": 2.0597336292266846,
+      "max_control_freq_hz": 14.621987658319304,
+      "horizon": 8,
+      "generated_action_throughput": 116.97590126655443,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 8,
+        "num_inference_steps": 4
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 1.130375862121582,
+      "model_inference_latency_ms": 67.34714984893799,
+      "model_inference_latency_std_ms": 166.77615721993104,
+      "e2e_latency_ms": 68.47752571105957,
+      "preprocessing_ratio": 0.01650725329783665,
+      "queue_cleared_each_call": false,
+      "power_avg_w": 124.65833333333335,
+      "power_max_w": 282.1,
+      "gpu_mem_avg_mib": 1538.8333333333333,
+      "gpu_mem_max_mib": 2801.0,
+      "module_import_s": 8.106231689453125e-06,
+      "checkpoint_load_s": 1.8787522315979004,
+      "move_to_gpu_s": 0.002042055130004883,
+      "total_cold_start_s": 1.8808023929595947,
+      "max_control_freq_hz": 14.603331379400197,
+      "horizon": 8,
+      "generated_action_throughput": 116.82665103520158,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 8,
+        "num_inference_steps": 8
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 1.1289739608764648,
+      "model_inference_latency_ms": 67.08794116973877,
+      "model_inference_latency_std_ms": 166.13306433306107,
+      "e2e_latency_ms": 68.21691513061523,
+      "preprocessing_ratio": 0.0165497656807672,
+      "queue_cleared_each_call": false,
+      "power_avg_w": 127.64666666666666,
+      "power_max_w": 282.75,
+      "gpu_mem_avg_mib": 1538.8333333333333,
+      "gpu_mem_max_mib": 2801.0,
+      "module_import_s": 8.821487426757812e-06,
+      "checkpoint_load_s": 1.8849077224731445,
+      "move_to_gpu_s": 0.002031087875366211,
+      "total_cold_start_s": 1.8869476318359375,
+      "max_control_freq_hz": 14.659120807285047,
+      "horizon": 8,
+      "generated_action_throughput": 117.27296645828038,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 8,
+        "num_inference_steps": 16
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 1.1308097839355469,
+      "model_inference_latency_ms": 67.40994453430176,
+      "model_inference_latency_std_ms": 166.9300832171115,
+      "e2e_latency_ms": 68.5407543182373,
+      "preprocessing_ratio": 0.0164983562726076,
+      "queue_cleared_each_call": false,
+      "power_avg_w": 122.5,
+      "power_max_w": 283.16,
+      "gpu_mem_avg_mib": 1538.8333333333333,
+      "gpu_mem_max_mib": 2801.0,
+      "module_import_s": 8.58306884765625e-06,
+      "checkpoint_load_s": 1.8725049495697021,
+      "move_to_gpu_s": 0.0020072460174560547,
+      "total_cold_start_s": 1.8745207786560059,
+      "max_control_freq_hz": 14.589859857056172,
+      "horizon": 16,
+      "generated_action_throughput": 233.43775771289876,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 16,
+        "num_inference_steps": 8
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 1.1282539367675781,
+      "model_inference_latency_ms": 67.23458766937256,
+      "model_inference_latency_std_ms": 166.49821665226838,
+      "e2e_latency_ms": 68.36284160614014,
+      "preprocessing_ratio": 0.016503906365797436,
+      "queue_cleared_each_call": false,
+      "power_avg_w": 127.03249999999998,
+      "power_max_w": 284.25,
+      "gpu_mem_avg_mib": 1538.8333333333333,
+      "gpu_mem_max_mib": 2801.0,
+      "module_import_s": 1.430511474609375e-05,
+      "checkpoint_load_s": 1.806894063949585,
+      "move_to_gpu_s": 0.0020363330841064453,
+      "total_cold_start_s": 1.8089447021484375,
+      "max_control_freq_hz": 14.627829629454478,
+      "horizon": 32,
+      "generated_action_throughput": 468.0905481425433,
+      "model_size_b": 0.270658348,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea diffusion \u5167\u90e8",
+        "breakdown_m_params": {
+          "rgb_encoder": 11.197088,
+          "unet": 259.46126
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 32,
+        "num_inference_steps": 8
+      }
+    }
+  ]
+}

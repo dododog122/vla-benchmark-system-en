@@ -1,0 +1,61 @@
+{
+  "model_name": "pi0_horizon40",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_pi0_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-19T16:06:10.741621",
+  "results": [
+    {
+      "has_queue_mechanism": true,
+      "queue_attribute": "_action_queue",
+      "pure_inference": {
+        "ttfac_ms": 1.3985967636108398,
+        "inference_latency_ms": 339.85010623931885,
+        "inference_latency_std_ms": 6.045179241449431,
+        "e2e_latency_ms": 341.2487030029297,
+        "max_freq_hz": 2.9304140680980546,
+        "generated_action_throughput": 117.21656272392218,
+        "power_avg_w": 149.52375,
+        "power_max_w": 259.24,
+        "gpu_mem_avg_mib": 12260.083333333334,
+        "gpu_mem_max_mib": 20050.0
+      },
+      "effective_control": {
+        "ttfac_ms": 1.238102912902832,
+        "inference_latency_ms": 9.931063652038574,
+        "e2e_latency_ms": 11.169166564941406,
+        "n_samples": 50,
+        "max_freq_hz": 89.5321951002927,
+        "generated_action_throughput": 3581.287804011708,
+        "power_avg_w": 114.575,
+        "power_max_w": 191.16,
+        "gpu_mem_avg_mib": 12269.0,
+        "gpu_mem_max_mib": 20050.0
+      },
+      "module_import_s": 4.989396333694458,
+      "checkpoint_load_s": 118.34844279289246,
+      "move_to_gpu_s": 0.008708715438842773,
+      "total_cold_start_s": 123.34654784202576,
+      "horizon": 40,
+      "model_size_b": 4.028019472,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "paligemma_with_expert": 4024.771312,
+          "action_in_proj": 0.033792,
+          "action_out_proj": 0.0328,
+          "state_proj": 0.033792,
+          "action_time_mlp_in": 2.098176,
+          "action_time_mlp_out": 1.0496
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 40
+      }
+    }
+  ]
+}

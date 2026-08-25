@@ -1,0 +1,73 @@
+{
+  "model_name": "GR00T",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_groot_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-13T12:21:25.530010",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 16.614279747009277,
+      "model_inference_latency_ms": 65.68529605865479,
+      "e2e_latency_ms": 82.29957580566406,
+      "preprocessing_ratio": 0.20187564254572793,
+      "power_avg_w": 158.92499999999998,
+      "power_max_w": 249.91,
+      "gpu_mem_avg_mib": 27756.14285714286,
+      "gpu_mem_max_mib": 41540.0,
+      "max_control_freq_hz": 12.150730914595766,
+      "model_size_b": 3.144016,
+      "sweep_overrides": {
+        "n_action_steps": 10
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 16.267991065979004,
+      "model_inference_latency_ms": 42.69418716430664,
+      "e2e_latency_ms": 58.962178230285645,
+      "preprocessing_ratio": 0.2759055305325038,
+      "power_avg_w": 150.8790909090909,
+      "power_max_w": 244.09,
+      "gpu_mem_avg_mib": 29025.954545454544,
+      "gpu_mem_max_mib": 44346.0,
+      "max_control_freq_hz": 16.960024714391484,
+      "model_size_b": 3.144016,
+      "sweep_overrides": {
+        "n_action_steps": 20
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 16.298322677612305,
+      "model_inference_latency_ms": 16.399145126342773,
+      "e2e_latency_ms": 32.69746780395508,
+      "preprocessing_ratio": 0.49845825295501517,
+      "power_avg_w": 162.16166666666666,
+      "power_max_w": 249.72,
+      "gpu_mem_avg_mib": 27586.166666666668,
+      "gpu_mem_max_mib": 41092.0,
+      "max_control_freq_hz": 30.583408048467906,
+      "model_size_b": 3.144016,
+      "sweep_overrides": {
+        "n_action_steps": 40
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 15.617246627807617,
+      "model_inference_latency_ms": 16.05520248413086,
+      "e2e_latency_ms": 31.672449111938477,
+      "preprocessing_ratio": 0.49308617002153204,
+      "power_avg_w": 159.45083333333335,
+      "power_max_w": 252.49,
+      "gpu_mem_avg_mib": 27586.166666666668,
+      "gpu_mem_max_mib": 41092.0,
+      "max_control_freq_hz": 31.57318199378097,
+      "model_size_b": 3.144016,
+      "sweep_overrides": {
+        "n_action_steps": 80
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "model_name": "ACT",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_act_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-13T15:10:41.333833",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 0.9830331802368164,
+      "model_inference_latency_ms": 0.4260063171386719,
+      "e2e_latency_ms": 1.4090394973754883,
+      "preprocessing_ratio": 0.6976619051970071,
+      "power_avg_w": 32.835,
+      "power_max_w": 49.39,
+      "gpu_mem_avg_mib": 949.0,
+      "gpu_mem_max_mib": 1722.0,
+      "module_import_s": 4.663916110992432,
+      "checkpoint_load_s": 0.9398484230041504,
+      "move_to_gpu_s": 0.0015423297882080078,
+      "total_cold_start_s": 5.60530686378479,
+      "max_control_freq_hz": 709.7033134008128,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": null
+    }
+  ]
+}

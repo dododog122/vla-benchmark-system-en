@@ -1,0 +1,117 @@
+{
+  "model_name": "GR00T_sweep",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_groot_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-13T15:20:31.527114",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 13.674874305725098,
+      "model_inference_latency_ms": 66.30129814147949,
+      "e2e_latency_ms": 79.97617244720459,
+      "preprocessing_ratio": 0.1709868563008866,
+      "power_avg_w": 54.38928571428572,
+      "power_max_w": 99.46,
+      "gpu_mem_avg_mib": 7563.357142857143,
+      "gpu_mem_max_mib": 16228.0,
+      "module_import_s": 4.6630542278289795,
+      "checkpoint_load_s": 10.737321376800537,
+      "move_to_gpu_s": 0.01205301284790039,
+      "total_cold_start_s": 15.412428617477417,
+      "max_control_freq_hz": 12.503724164345815,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 10
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 14.179677963256836,
+      "model_inference_latency_ms": 41.272735595703125,
+      "e2e_latency_ms": 55.45241355895996,
+      "preprocessing_ratio": 0.255708941292163,
+      "power_avg_w": 54.41166666666666,
+      "power_max_w": 94.69,
+      "gpu_mem_avg_mib": 7460.5,
+      "gpu_mem_max_mib": 16208.0,
+      "module_import_s": 1.049041748046875e-05,
+      "checkpoint_load_s": 7.985992908477783,
+      "move_to_gpu_s": 0.00969386100769043,
+      "total_cold_start_s": 7.995697259902954,
+      "max_control_freq_hz": 18.03348016469557,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 20
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 13.555703163146973,
+      "model_inference_latency_ms": 15.959358215332031,
+      "e2e_latency_ms": 29.515061378479004,
+      "preprocessing_ratio": 0.45928087322329453,
+      "power_avg_w": 52.560833333333335,
+      "power_max_w": 84.96,
+      "gpu_mem_avg_mib": 7456.166666666667,
+      "gpu_mem_max_mib": 16208.0,
+      "module_import_s": 1.0967254638671875e-05,
+      "checkpoint_load_s": 7.8606367111206055,
+      "move_to_gpu_s": 0.009390830993652344,
+      "total_cold_start_s": 7.8700385093688965,
+      "max_control_freq_hz": 33.88100696037017,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 40
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 13.525547981262207,
+      "model_inference_latency_ms": 16.08860492706299,
+      "e2e_latency_ms": 29.614152908325195,
+      "preprocessing_ratio": 0.45672581022771297,
+      "power_avg_w": 52.52285714285715,
+      "power_max_w": 86.44,
+      "gpu_mem_avg_mib": 7400.071428571428,
+      "gpu_mem_max_mib": 16208.0,
+      "module_import_s": 1.0728836059570312e-05,
+      "checkpoint_load_s": 8.102648496627808,
+      "move_to_gpu_s": 0.009511947631835938,
+      "total_cold_start_s": 8.112171173095703,
+      "max_control_freq_hz": 33.767638165968876,
+      "model_size_b": 3.144016,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea _groot_model \u5167\u90e8",
+        "breakdown_m_params": {
+          "backbone": 1523.500032,
+          "action_head": 1620.515968
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 80
+      }
+    }
+  ]
+}

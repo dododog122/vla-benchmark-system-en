@@ -1,0 +1,241 @@
+{
+  "model_name": "ACT_extended_sweep",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_act_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-17T11:54:31.506721",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 1.0022544860839844,
+      "model_inference_latency_ms": 6.95338249206543,
+      "e2e_latency_ms": 7.955636978149414,
+      "preprocessing_ratio": 0.12598041977490054,
+      "power_avg_w": 69.4575,
+      "power_max_w": 71.05,
+      "gpu_mem_avg_mib": 27323.0,
+      "gpu_mem_max_mib": 27826.0,
+      "module_import_s": 4.993502616882324,
+      "checkpoint_load_s": 1.2205150127410889,
+      "move_to_gpu_s": 0.0015027523040771484,
+      "total_cold_start_s": 6.21552038192749,
+      "max_control_freq_hz": 125.69703755293938,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 10
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 0.9965372085571289,
+      "model_inference_latency_ms": 4.410886764526367,
+      "e2e_latency_ms": 5.407423973083496,
+      "preprocessing_ratio": 0.1842905630328945,
+      "power_avg_w": 70.9075,
+      "power_max_w": 75.15,
+      "gpu_mem_avg_mib": 27220.5,
+      "gpu_mem_max_mib": 27552.0,
+      "module_import_s": 8.58306884765625e-06,
+      "checkpoint_load_s": 0.6547629833221436,
+      "move_to_gpu_s": 0.0014731884002685547,
+      "total_cold_start_s": 0.6562447547912598,
+      "max_control_freq_hz": 184.9309403105239,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 20
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 1.0184335708618164,
+      "model_inference_latency_ms": 1.860976219177246,
+      "e2e_latency_ms": 2.8794097900390625,
+      "preprocessing_ratio": 0.3536952518481227,
+      "power_avg_w": 69.5475,
+      "power_max_w": 71.72,
+      "gpu_mem_avg_mib": 27220.5,
+      "gpu_mem_max_mib": 27552.0,
+      "module_import_s": 9.298324584960938e-06,
+      "checkpoint_load_s": 0.6502206325531006,
+      "move_to_gpu_s": 0.0014789104461669922,
+      "total_cold_start_s": 0.6517088413238525,
+      "max_control_freq_hz": 347.2933944516573,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 40
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 0.9890508651733398,
+      "model_inference_latency_ms": 1.761770248413086,
+      "e2e_latency_ms": 2.750821113586426,
+      "preprocessing_ratio": 0.3595475039392327,
+      "power_avg_w": 68.7175,
+      "power_max_w": 70.35,
+      "gpu_mem_avg_mib": 27220.5,
+      "gpu_mem_max_mib": 27552.0,
+      "module_import_s": 8.58306884765625e-06,
+      "checkpoint_load_s": 0.6366164684295654,
+      "move_to_gpu_s": 0.0014679431915283203,
+      "total_cold_start_s": 0.6380929946899414,
+      "max_control_freq_hz": 363.52781904317817,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 60
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 0.9827136993408203,
+      "model_inference_latency_ms": 0.4146575927734375,
+      "e2e_latency_ms": 1.3973712921142578,
+      "preprocessing_ratio": 0.7032588295512712,
+      "power_avg_w": 68.4675,
+      "power_max_w": 69.4,
+      "gpu_mem_avg_mib": 27220.5,
+      "gpu_mem_max_mib": 27552.0,
+      "module_import_s": 7.867813110351562e-06,
+      "checkpoint_load_s": 0.6326501369476318,
+      "move_to_gpu_s": 0.0014834403991699219,
+      "total_cold_start_s": 0.6341414451599121,
+      "max_control_freq_hz": 715.6294147756356,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 80
+      }
+    },
+    {
+      "time_to_first_action_chunk_ms": 0.9846973419189453,
+      "model_inference_latency_ms": 0.4210948944091797,
+      "e2e_latency_ms": 1.405792236328125,
+      "preprocessing_ratio": 0.7004572343427765,
+      "power_avg_w": 68.22999999999999,
+      "power_max_w": 68.49,
+      "gpu_mem_avg_mib": 27220.5,
+      "gpu_mem_max_mib": 27552.0,
+      "module_import_s": 8.344650268554688e-06,
+      "checkpoint_load_s": 0.6273951530456543,
+      "move_to_gpu_s": 0.0014994144439697266,
+      "total_cold_start_s": 0.6289029121398926,
+      "max_control_freq_hz": 711.342667969174,
+      "model_size_b": 0.051609484,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "vae_encoder": 17.332736,
+          "vae_encoder_cls_embed": 0.000512,
+          "vae_encoder_robot_state_input_proj": 0.006656,
+          "vae_encoder_action_input_proj": 0.006656,
+          "vae_encoder_latent_output_proj": 0.032832,
+          "backbone": 11.166912,
+          "encoder": 17.332736,
+          "decoder": 5.385856,
+          "encoder_robot_state_input_proj": 0.006656,
+          "encoder_latent_input_proj": 0.016896,
+          "encoder_img_feat_input_proj": 0.262656,
+          "encoder_1d_feature_pos_embed": 0.001024,
+          "decoder_pos_embed": 0.0512,
+          "action_head": 0.006156
+        }
+      },
+      "sweep_overrides": {
+        "n_action_steps": 100
+      }
+    }
+  ]
+}

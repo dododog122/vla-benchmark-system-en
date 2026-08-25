@@ -1,0 +1,41 @@
+{
+  "model_name": "pi0",
+  "checkpoint_path": "/home/advan/outputs/train/handoff_pi0_v1/checkpoints/last/pretrained_model",
+  "hardware": {
+    "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+    "gpu_memory": "49140 MiB",
+    "driver_version": "580.126.09\nNVIDIA RTX 6000 Ada Generation",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35"
+  },
+  "timestamp": "2026-08-13T15:16:16.916295",
+  "results": [
+    {
+      "time_to_first_action_chunk_ms": 1.149911880493164,
+      "model_inference_latency_ms": 31.991100311279297,
+      "e2e_latency_ms": 33.14101219177246,
+      "preprocessing_ratio": 0.034697548579359305,
+      "power_avg_w": 68.42333333333333,
+      "power_max_w": 148.23,
+      "gpu_mem_avg_mib": 8731.166666666666,
+      "gpu_mem_max_mib": 17318.0,
+      "module_import_s": 4.660264730453491,
+      "checkpoint_load_s": 111.77324962615967,
+      "move_to_gpu_s": 0.008156299591064453,
+      "total_cold_start_s": 116.44167065620422,
+      "max_control_freq_hz": 30.174093483127184,
+      "model_size_b": 4.028019472,
+      "param_breakdown": {
+        "note": "\u62c6\u89e3\u81ea model \u5167\u90e8",
+        "breakdown_m_params": {
+          "paligemma_with_expert": 4024.771312,
+          "action_in_proj": 0.033792,
+          "action_out_proj": 0.0328,
+          "state_proj": 0.033792,
+          "action_time_mlp_in": 2.098176,
+          "action_time_mlp_out": 1.0496
+        }
+      },
+      "sweep_overrides": null
+    }
+  ]
+}
